@@ -1,4 +1,0 @@
-This is a new initial file
-and is been edited
-Soft reset practice line 1
-Soft reset practice line 2
